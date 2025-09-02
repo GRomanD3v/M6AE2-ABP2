@@ -1,10 +1,10 @@
 # Ejercicio M6AE2 - ABP2 Templates y rendering en Vue
 ### Autor: Gonzalo Román
-### Repositorio:
+### Repositorio: https://github.com/GRomanD3v/M6AE2-ABP2.git
 ---
 # Aprendizaje esperado:
 Utilizar la sintaxis de templates de Vuex para el despliegue de valores
-y variables que den solución a un requerimiento
+y variables que den solución a un requerimiento.
 
 ---
 # Proyecto: Lista de Personajes Vuex
